@@ -1,0 +1,5 @@
+print('Hello Coders', end=':')
+print(10, end=':')
+print(10.2, end='\r')
+print(True, end=':')
+print(False, end='')

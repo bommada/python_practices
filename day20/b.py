@@ -1,0 +1,10 @@
+a=10
+b=20
+s=a+b
+d=a-b
+m=a*b
+d=a/b
+print(s)
+print(d)
+print(m)
+print(d)

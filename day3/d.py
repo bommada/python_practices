@@ -1,0 +1,5 @@
+print('Hello')
+print(10)
+print(10.2)
+print(True)
+print(3+4j)

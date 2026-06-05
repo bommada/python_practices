@@ -1,0 +1,5 @@
+print('Hello Coders')
+print(10)
+print('10.2')
+print('True')
+print(False)

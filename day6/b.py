@@ -1,0 +1,10 @@
+i=10
+j=10.2
+k='hello'
+l=True
+m=3+4j
+print(type(i))
+print(type(j))
+print(type(k))
+print(type(l))
+print(type(m))
